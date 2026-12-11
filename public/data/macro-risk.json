@@ -1,9 +1,9 @@
 {
   "meta": {
-    "generatedAt": "2026-12-10T08:27:01.429Z",
+    "generatedAt": "2026-12-11T02:10:20.930Z",
     "source": "us-market-radar macroRisk pipeline",
     "summary": {
-      "score": 51.8,
+      "score": 52.7,
       "label": "觀察",
       "tone": "neutral",
       "meaning": "中性觀察",
@@ -12,9 +12,9 @@
     }
   },
   "macroRisk": {
-    "generatedAt": "2026-12-10T08:27:01.429Z",
+    "generatedAt": "2026-12-11T02:10:20.930Z",
     "summary": {
-      "score": 51.8,
+      "score": 52.7,
       "label": "觀察",
       "tone": "neutral",
       "meaning": "中性觀察",
@@ -26,13 +26,13 @@
         "id": "us-debt",
         "name": "美國國債水位",
         "category": "主權債務",
-        "value": "$40.83T，約 30 交易日變化 +$430.1B",
+        "value": "$40.79T，約 30 交易日變化 +$349.5B",
         "score": 100,
         "label": "高壓力",
         "tone": "strong-down",
         "meaning": "宏觀壓力或大資金防守很強",
-        "asOf": "2026-12-08",
-        "checkedAt": "2026-12-10T08:27:01.429Z",
+        "asOf": "2026-12-09",
+        "checkedAt": "2026-12-11T02:10:20.930Z",
         "cadence": "每日或交易日更新",
         "sourceLabel": "U.S. Treasury FiscalData Debt to the Penny",
         "sourceUrl": "https://fiscaldata.treasury.gov/datasets/debt-to-the-penny/debt-to-the-penny",
@@ -44,7 +44,7 @@
           },
           {
             "label": "政府內部持有",
-            "value": "$7.79T"
+            "value": "$7.75T"
           }
         ]
       },
@@ -52,13 +52,13 @@
         "id": "hy-oas",
         "name": "美國高收益信用利差",
         "category": "信貸風險",
-        "value": "3.60% / 5期 +0.09 / 20期 +0.3",
-        "score": 35.7,
+        "value": "3.65% / 5期 +0.17 / 20期 +0.35",
+        "score": 39.8,
         "label": "低壓力",
         "tone": "up",
         "meaning": "壓力尚低",
-        "asOf": "2026-12-08",
-        "checkedAt": "2026-12-10T08:27:01.263Z",
+        "asOf": "2026-12-09",
+        "checkedAt": "2026-12-11T02:10:20.820Z",
         "cadence": "每日，收盤資料",
         "sourceLabel": "FRED ICE BofA US High Yield OAS (BAMLH0A0HYM2)",
         "sourceUrl": "https://fred.stlouisfed.org/series/BAMLH0A0HYM2",
@@ -74,7 +74,7 @@
         "tone": "up",
         "meaning": "壓力尚低",
         "asOf": "2026-12-04",
-        "checkedAt": "2026-12-10T08:27:01.264Z",
+        "checkedAt": "2026-12-11T02:10:20.820Z",
         "cadence": "每週",
         "sourceLabel": "FRED St. Louis Fed FSI (STLFSI4)",
         "sourceUrl": "https://fred.stlouisfed.org/series/STLFSI4",
@@ -90,7 +90,7 @@
         "tone": "up",
         "meaning": "壓力尚低",
         "asOf": "2026-12-04",
-        "checkedAt": "2026-12-10T08:27:01.264Z",
+        "checkedAt": "2026-12-11T02:10:20.820Z",
         "cadence": "每週",
         "sourceLabel": "FRED Chicago Fed NFCI (NFCI)",
         "sourceUrl": "https://fred.stlouisfed.org/series/NFCI",
@@ -106,7 +106,7 @@
         "tone": "neutral",
         "meaning": "資料不足",
         "asOf": null,
-        "checkedAt": "2026-12-10T08:27:01.429Z",
+        "checkedAt": "2026-12-11T02:10:20.930Z",
         "cadence": "依來源更新",
         "sourceLabel": "資料不足，無法確認",
         "sourceUrl": null,
