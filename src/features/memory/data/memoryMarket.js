@@ -1,10 +1,10 @@
 export const memoryMarketData = {
   "meta": {
-    "generatedAt": "2026-12-14T05:49:48.297Z",
+    "generatedAt": "2026-12-14T23:39:01.044Z",
     "source": "us-market-radar memoryMarket pipeline",
     "summary": {
       "status": "pass",
-      "score": 67.9,
+      "score": 69.3,
       "label": "記憶體循環偏多",
       "headline": "HBM 是 AI 主線，DRAM / NAND 是供給排擠與資料中心擴張的放大器。",
       "interpretation": "優先看 HBM 供應商、封裝產能與 HBM4 進度；DDR5 與 NAND 價格代表 AI demand 擴散到通用伺服器與儲存鏈。",
@@ -23,10 +23,10 @@ export const memoryMarketData = {
     }
   },
   "memoryMarket": {
-    "generatedAt": "2026-12-14T05:49:47.178Z",
+    "generatedAt": "2026-12-14T23:38:58.855Z",
     "summary": {
       "status": "pass",
-      "score": 67.9,
+      "score": 69.3,
       "label": "記憶體循環偏多",
       "headline": "HBM 是 AI 主線，DRAM / NAND 是供給排擠與資料中心擴張的放大器。",
       "interpretation": "優先看 HBM 供應商、封裝產能與 HBM4 進度；DDR5 與 NAND 價格代表 AI demand 擴散到通用伺服器與儲存鏈。",
@@ -48,9 +48,9 @@ export const memoryMarketData = {
         "id": "hbm",
         "label": "HBM",
         "rank": 1,
-        "score": 75.5,
+        "score": 79.6,
         "tone": "up",
-        "metric": "代理20日 -3.07%",
+        "metric": "代理20日 +1.97%",
         "detail": "AI 訓練與推論 decode 的高頻寬核心，供應商往 HBM4 / HBM4e 競爭。",
         "components": [
           "HBM3e",
@@ -78,7 +78,7 @@ export const memoryMarketData = {
         ],
         "sourceLabel": "TrendForce DRAM Spot Price",
         "sourceUrl": "https://www.trendforce.com.tw/price/dram/mobileDram_contract",
-        "sourceAsOf": "2026-12-14T03:00:00.000Z"
+        "sourceAsOf": "2026-12-14T10:10:00.000Z"
       },
       {
         "id": "nand",
@@ -115,131 +115,131 @@ export const memoryMarketData = {
         "priority": 2,
         "series": [
           {
-            "time": "2026-11-15T03:00:00.000Z",
+            "time": "2026-11-15T10:10:00.000Z",
             "value": 40.699
           },
           {
-            "time": "2026-11-16T03:00:00.000Z",
+            "time": "2026-11-16T10:10:00.000Z",
             "value": 40.796
           },
           {
-            "time": "2026-11-17T03:00:00.000Z",
+            "time": "2026-11-17T10:10:00.000Z",
             "value": 40.884
           },
           {
-            "time": "2026-11-18T03:00:00.000Z",
+            "time": "2026-11-18T10:10:00.000Z",
             "value": 40.955
           },
           {
-            "time": "2026-11-19T03:00:00.000Z",
+            "time": "2026-11-19T10:10:00.000Z",
             "value": 41.004
           },
           {
-            "time": "2026-11-20T03:00:00.000Z",
+            "time": "2026-11-20T10:10:00.000Z",
             "value": 41.026
           },
           {
-            "time": "2026-11-21T03:00:00.000Z",
+            "time": "2026-11-21T10:10:00.000Z",
             "value": 41.02
           },
           {
-            "time": "2026-11-22T03:00:00.000Z",
+            "time": "2026-11-22T10:10:00.000Z",
             "value": 40.991
           },
           {
-            "time": "2026-11-23T03:00:00.000Z",
+            "time": "2026-11-23T10:10:00.000Z",
             "value": 40.941
           },
           {
-            "time": "2026-11-24T03:00:00.000Z",
+            "time": "2026-11-24T10:10:00.000Z",
             "value": 40.879
           },
           {
-            "time": "2026-11-25T03:00:00.000Z",
+            "time": "2026-11-25T10:10:00.000Z",
             "value": 40.813
           },
           {
-            "time": "2026-11-26T03:00:00.000Z",
+            "time": "2026-11-26T10:10:00.000Z",
             "value": 40.753
           },
           {
-            "time": "2026-11-27T03:00:00.000Z",
+            "time": "2026-11-27T10:10:00.000Z",
             "value": 40.706
           },
           {
-            "time": "2026-11-28T03:00:00.000Z",
+            "time": "2026-11-28T10:10:00.000Z",
             "value": 40.679
           },
           {
-            "time": "2026-11-29T03:00:00.000Z",
+            "time": "2026-11-29T10:10:00.000Z",
             "value": 40.678
           },
           {
-            "time": "2026-11-30T03:00:00.000Z",
+            "time": "2026-11-30T10:10:00.000Z",
             "value": 40.704
           },
           {
-            "time": "2026-12-01T03:00:00.000Z",
+            "time": "2026-12-01T10:10:00.000Z",
             "value": 40.756
           },
           {
-            "time": "2026-12-02T03:00:00.000Z",
+            "time": "2026-12-02T10:10:00.000Z",
             "value": 40.831
           },
           {
-            "time": "2026-12-03T03:00:00.000Z",
+            "time": "2026-12-03T10:10:00.000Z",
             "value": 40.92
           },
           {
-            "time": "2026-12-04T03:00:00.000Z",
+            "time": "2026-12-04T10:10:00.000Z",
             "value": 41.018
           },
           {
-            "time": "2026-12-05T03:00:00.000Z",
+            "time": "2026-12-05T10:10:00.000Z",
             "value": 41.114
           },
           {
-            "time": "2026-12-06T03:00:00.000Z",
+            "time": "2026-12-06T10:10:00.000Z",
             "value": 41.2
           },
           {
-            "time": "2026-12-07T03:00:00.000Z",
+            "time": "2026-12-07T10:10:00.000Z",
             "value": 41.268
           },
           {
-            "time": "2026-12-08T03:00:00.000Z",
+            "time": "2026-12-08T10:10:00.000Z",
             "value": 41.313
           },
           {
-            "time": "2026-12-09T03:00:00.000Z",
+            "time": "2026-12-09T10:10:00.000Z",
             "value": 41.331
           },
           {
-            "time": "2026-12-10T03:00:00.000Z",
+            "time": "2026-12-10T10:10:00.000Z",
             "value": 41.322
           },
           {
-            "time": "2026-12-11T03:00:00.000Z",
+            "time": "2026-12-11T10:10:00.000Z",
             "value": 41.288
           },
           {
-            "time": "2026-12-12T03:00:00.000Z",
+            "time": "2026-12-12T10:10:00.000Z",
             "value": 41.237
           },
           {
-            "time": "2026-12-13T03:00:00.000Z",
+            "time": "2026-12-13T10:10:00.000Z",
             "value": 41.173
           },
           {
-            "time": "2026-12-14T03:00:00.000Z",
+            "time": "2026-12-14T10:10:00.000Z",
             "value": 41.108
           }
         ],
         "historyStatus": "latest-plus-change",
         "sourceLabel": "TrendForce DRAM Spot Price",
         "sourceUrl": "https://www.trendforce.com.tw/price/dram/mobileDram_contract",
-        "sourceAsOf": "2026-12-14T03:00:00.000Z",
-        "checkedAt": "2026-12-14T05:49:47.178Z"
+        "sourceAsOf": "2026-12-14T10:10:00.000Z",
+        "checkedAt": "2026-12-14T23:38:58.855Z"
       },
       {
         "id": "dram-ddr5-contract",
@@ -380,7 +380,7 @@ export const memoryMarketData = {
         "sourceLabel": "TrendForce DRAM Contract Price",
         "sourceUrl": "https://www.trendforce.com.tw/price/dram/mobileDram_contract",
         "sourceAsOf": "2026-10-30T07:00:00.000Z",
-        "checkedAt": "2026-12-14T05:49:47.178Z"
+        "checkedAt": "2026-12-14T23:38:58.855Z"
       },
       {
         "id": "dram-ddr4-spot",
@@ -397,131 +397,131 @@ export const memoryMarketData = {
         "priority": 4,
         "series": [
           {
-            "time": "2026-11-15T03:00:00.000Z",
+            "time": "2026-11-15T10:10:00.000Z",
             "value": 58.238
           },
           {
-            "time": "2026-11-16T03:00:00.000Z",
+            "time": "2026-11-16T10:10:00.000Z",
             "value": 58.352
           },
           {
-            "time": "2026-11-17T03:00:00.000Z",
+            "time": "2026-11-17T10:10:00.000Z",
             "value": 58.454
           },
           {
-            "time": "2026-11-18T03:00:00.000Z",
+            "time": "2026-11-18T10:10:00.000Z",
             "value": 58.532
           },
           {
-            "time": "2026-11-19T03:00:00.000Z",
+            "time": "2026-11-19T10:10:00.000Z",
             "value": 58.578
           },
           {
-            "time": "2026-11-20T03:00:00.000Z",
+            "time": "2026-11-20T10:10:00.000Z",
             "value": 58.586
           },
           {
-            "time": "2026-11-21T03:00:00.000Z",
+            "time": "2026-11-21T10:10:00.000Z",
             "value": 58.556
           },
           {
-            "time": "2026-11-22T03:00:00.000Z",
+            "time": "2026-11-22T10:10:00.000Z",
             "value": 58.491
           },
           {
-            "time": "2026-11-23T03:00:00.000Z",
+            "time": "2026-11-23T10:10:00.000Z",
             "value": 58.398
           },
           {
-            "time": "2026-11-24T03:00:00.000Z",
+            "time": "2026-11-24T10:10:00.000Z",
             "value": 58.287
           },
           {
-            "time": "2026-11-25T03:00:00.000Z",
+            "time": "2026-11-25T10:10:00.000Z",
             "value": 58.171
           },
           {
-            "time": "2026-11-26T03:00:00.000Z",
+            "time": "2026-11-26T10:10:00.000Z",
             "value": 58.063
           },
           {
-            "time": "2026-11-27T03:00:00.000Z",
+            "time": "2026-11-27T10:10:00.000Z",
             "value": 57.974
           },
           {
-            "time": "2026-11-28T03:00:00.000Z",
+            "time": "2026-11-28T10:10:00.000Z",
             "value": 57.913
           },
           {
-            "time": "2026-11-29T03:00:00.000Z",
+            "time": "2026-11-29T10:10:00.000Z",
             "value": 57.889
           },
           {
-            "time": "2026-11-30T03:00:00.000Z",
+            "time": "2026-11-30T10:10:00.000Z",
             "value": 57.903
           },
           {
-            "time": "2026-12-01T03:00:00.000Z",
+            "time": "2026-12-01T10:10:00.000Z",
             "value": 57.954
           },
           {
-            "time": "2026-12-02T03:00:00.000Z",
+            "time": "2026-12-02T10:10:00.000Z",
             "value": 58.036
           },
           {
-            "time": "2026-12-03T03:00:00.000Z",
+            "time": "2026-12-03T10:10:00.000Z",
             "value": 58.14
           },
           {
-            "time": "2026-12-04T03:00:00.000Z",
+            "time": "2026-12-04T10:10:00.000Z",
             "value": 58.256
           },
           {
-            "time": "2026-12-05T03:00:00.000Z",
+            "time": "2026-12-05T10:10:00.000Z",
             "value": 58.369
           },
           {
-            "time": "2026-12-06T03:00:00.000Z",
+            "time": "2026-12-06T10:10:00.000Z",
             "value": 58.468
           },
           {
-            "time": "2026-12-07T03:00:00.000Z",
+            "time": "2026-12-07T10:10:00.000Z",
             "value": 58.541
           },
           {
-            "time": "2026-12-08T03:00:00.000Z",
+            "time": "2026-12-08T10:10:00.000Z",
             "value": 58.581
           },
           {
-            "time": "2026-12-09T03:00:00.000Z",
+            "time": "2026-12-09T10:10:00.000Z",
             "value": 58.584
           },
           {
-            "time": "2026-12-10T03:00:00.000Z",
+            "time": "2026-12-10T10:10:00.000Z",
             "value": 58.548
           },
           {
-            "time": "2026-12-11T03:00:00.000Z",
+            "time": "2026-12-11T10:10:00.000Z",
             "value": 58.478
           },
           {
-            "time": "2026-12-12T03:00:00.000Z",
+            "time": "2026-12-12T10:10:00.000Z",
             "value": 58.382
           },
           {
-            "time": "2026-12-13T03:00:00.000Z",
+            "time": "2026-12-13T10:10:00.000Z",
             "value": 58.27
           },
           {
-            "time": "2026-12-14T03:00:00.000Z",
+            "time": "2026-12-14T10:10:00.000Z",
             "value": 58.154
           }
         ],
         "historyStatus": "latest-plus-change",
         "sourceLabel": "TrendForce DRAM Spot Price",
         "sourceUrl": "https://www.trendforce.com.tw/price/dram/mobileDram_contract",
-        "sourceAsOf": "2026-12-14T03:00:00.000Z",
-        "checkedAt": "2026-12-14T05:49:47.178Z"
+        "sourceAsOf": "2026-12-14T10:10:00.000Z",
+        "checkedAt": "2026-12-14T23:38:58.855Z"
       },
       {
         "id": "dram-ddr4-contract",
@@ -662,7 +662,7 @@ export const memoryMarketData = {
         "sourceLabel": "TrendForce DRAM Contract Price",
         "sourceUrl": "https://www.trendforce.com.tw/price/dram/mobileDram_contract",
         "sourceAsOf": "2026-10-30T07:00:00.000Z",
-        "checkedAt": "2026-12-14T05:49:47.178Z"
+        "checkedAt": "2026-12-14T23:38:58.855Z"
       },
       {
         "id": "nand-contract",
@@ -803,7 +803,7 @@ export const memoryMarketData = {
         "sourceLabel": "TrendForce NAND Flash Contract Price",
         "sourceUrl": "https://www.trendforce.com.tw/price/flash/pcc_oem_ssd_contract",
         "sourceAsOf": "2026-10-30T02:00:00.000Z",
-        "checkedAt": "2026-12-14T05:49:47.178Z"
+        "checkedAt": "2026-12-14T23:38:58.855Z"
       }
     ],
     "chartSeries": [
@@ -816,207 +816,207 @@ export const memoryMarketData = {
         "points": [
           {
             "time": "2026-09-16T20:00:00.000Z",
-            "value": 101.6
+            "value": 101.84
           },
           {
             "time": "2026-09-17T20:00:00.000Z",
-            "value": 103.14
+            "value": 103.37
           },
           {
             "time": "2026-09-18T20:00:00.000Z",
-            "value": 108.06
+            "value": 108.3
           },
           {
             "time": "2026-09-21T20:00:00.000Z",
-            "value": 110.49
+            "value": 110.73
           },
           {
             "time": "2026-09-22T20:00:00.000Z",
-            "value": 112.26
+            "value": 112.5
           },
           {
             "time": "2026-09-23T20:00:00.000Z",
-            "value": 112.84
+            "value": 113.1
           },
           {
             "time": "2026-09-24T20:00:00.000Z",
-            "value": 114.21
+            "value": 114.78
           },
           {
             "time": "2026-09-25T20:00:00.000Z",
-            "value": 114.72
+            "value": 115.3
           },
           {
             "time": "2026-09-28T20:00:00.000Z",
-            "value": 108.39
+            "value": 108.63
           },
           {
             "time": "2026-09-29T20:00:00.000Z",
-            "value": 108.92
+            "value": 109.16
           },
           {
             "time": "2026-09-30T20:00:00.000Z",
-            "value": 108.87
+            "value": 109.11
           },
           {
             "time": "2026-10-01T20:00:00.000Z",
-            "value": 112.05
+            "value": 112.3
           },
           {
             "time": "2026-10-02T20:00:00.000Z",
-            "value": 110.35
+            "value": 110.56
           },
           {
             "time": "2026-10-05T20:00:00.000Z",
-            "value": 112.35
+            "value": 112.91
           },
           {
             "time": "2026-10-06T20:00:00.000Z",
-            "value": 107.39
+            "value": 107.6
           },
           {
             "time": "2026-10-07T20:00:00.000Z",
-            "value": 107.32
+            "value": 107.52
           },
           {
             "time": "2026-10-08T20:00:00.000Z",
-            "value": 103.77
+            "value": 103.97
           },
           {
             "time": "2026-10-09T20:00:00.000Z",
-            "value": 107
+            "value": 107.48
           },
           {
             "time": "2026-10-12T20:00:00.000Z",
-            "value": 99.38
+            "value": 99.57
           },
           {
             "time": "2026-10-13T20:00:00.000Z",
-            "value": 92.87
+            "value": 93.07
           },
           {
             "time": "2026-10-14T20:00:00.000Z",
-            "value": 90.6
+            "value": 90.78
           },
           {
             "time": "2026-10-15T20:00:00.000Z",
-            "value": 85.73
+            "value": 85.91
           },
           {
             "time": "2026-10-16T20:00:00.000Z",
-            "value": 84.01
+            "value": 84.17
           },
           {
             "time": "2026-10-19T20:00:00.000Z",
-            "value": 85.69
+            "value": 85.87
           },
           {
             "time": "2026-10-20T20:00:00.000Z",
-            "value": 83.94
+            "value": 84.13
           },
           {
             "time": "2026-10-21T20:00:00.000Z",
-            "value": 87.43
+            "value": 87.64
           },
           {
             "time": "2026-10-22T20:00:00.000Z",
-            "value": 82.57
+            "value": 82.76
           },
           {
             "time": "2026-10-23T20:00:00.000Z",
-            "value": 84.35
+            "value": 84.52
           },
           {
             "time": "2026-10-26T20:00:00.000Z",
-            "value": 85.29
+            "value": 85.48
           },
           {
             "time": "2026-10-27T20:00:00.000Z",
-            "value": 88.94
+            "value": 89.15
           },
           {
             "time": "2026-10-28T20:00:00.000Z",
-            "value": 96.07
+            "value": 96.28
           },
           {
             "time": "2026-10-29T20:00:00.000Z",
-            "value": 94.42
+            "value": 94.63
           },
           {
             "time": "2026-10-30T20:00:00.000Z",
-            "value": 89.04
+            "value": 89.23
           },
           {
             "time": "2026-11-02T20:00:00.000Z",
-            "value": 88.15
+            "value": 88.33
           },
           {
             "time": "2026-11-03T20:00:00.000Z",
-            "value": 86.68
+            "value": 86.86
           },
           {
             "time": "2026-11-04T20:00:00.000Z",
-            "value": 83.89
+            "value": 84.06
           },
           {
             "time": "2026-11-05T20:00:00.000Z",
-            "value": 73.49
+            "value": 73.63
           },
           {
             "time": "2026-11-06T20:00:00.000Z",
-            "value": 70.58
+            "value": 70.71
           },
           {
             "time": "2026-11-09T20:00:00.000Z",
-            "value": 72.87
+            "value": 73.02
           },
           {
             "time": "2026-11-10T20:00:00.000Z",
-            "value": 75
+            "value": 75.15
           },
           {
             "time": "2026-11-11T20:00:00.000Z",
-            "value": 80.58
+            "value": 80.73
           },
           {
             "time": "2026-11-12T20:00:00.000Z",
-            "value": 79.73
+            "value": 79.89
           },
           {
             "time": "2026-11-13T20:00:00.000Z",
-            "value": 77.66
+            "value": 77.81
           },
           {
             "time": "2026-11-16T20:00:00.000Z",
-            "value": 72.37
+            "value": 72.51
           },
           {
             "time": "2026-11-17T20:00:00.000Z",
-            "value": 71.18
+            "value": 71.33
           },
           {
             "time": "2026-11-18T20:00:00.000Z",
-            "value": 72.43
+            "value": 72.58
           },
           {
             "time": "2026-11-19T20:00:00.000Z",
-            "value": 73.17
+            "value": 73.33
           },
           {
             "time": "2026-11-20T20:00:00.000Z",
-            "value": 66.34
+            "value": 66.48
           },
           {
             "time": "2026-11-23T20:00:00.000Z",
-            "value": 70.03
+            "value": 70.18
           },
           {
             "time": "2026-11-24T20:00:00.000Z",
-            "value": 69.37
+            "value": 69.52
           },
           {
             "time": "2026-11-25T20:00:00.000Z",
-            "value": 63.98
+            "value": 64.13
           },
           {
             "time": "2026-11-26T20:00:00.000Z",
@@ -1024,51 +1024,51 @@ export const memoryMarketData = {
           },
           {
             "time": "2026-11-27T20:00:00.000Z",
-            "value": 68.49
+            "value": 68.65
           },
           {
             "time": "2026-11-30T20:00:00.000Z",
-            "value": 74.54
+            "value": 74.72
           },
           {
             "time": "2026-12-01T20:00:00.000Z",
-            "value": 76.97
+            "value": 77.16
           },
           {
             "time": "2026-12-02T20:00:00.000Z",
-            "value": 77.1
+            "value": 77.28
           },
           {
             "time": "2026-12-03T20:00:00.000Z",
-            "value": 80.17
+            "value": 80.35
           },
           {
             "time": "2026-12-04T20:00:00.000Z",
-            "value": 75.8
+            "value": 75.97
           },
           {
             "time": "2026-12-07T20:00:00.000Z",
-            "value": 73.02
+            "value": 73.18
           },
           {
             "time": "2026-12-08T20:00:00.000Z",
-            "value": 73.48
+            "value": 73.65
           },
           {
             "time": "2026-12-09T20:00:00.000Z",
-            "value": 75.14
+            "value": 75.32
           },
           {
             "time": "2026-12-10T20:00:00.000Z",
-            "value": 74.93
+            "value": 75.1
           },
           {
             "time": "2026-12-11T20:00:00.000Z",
-            "value": 73.54
+            "value": 73.7
           },
           {
             "time": "2026-12-14T20:00:00.000Z",
-            "value": 70.15
+            "value": 73.94
           }
         ],
         "sourceLabel": "Yahoo Finance supplier basket",
@@ -1083,152 +1083,152 @@ export const memoryMarketData = {
         "color": "#107c5c",
         "points": [
           {
-            "time": "2026-11-15T03:00:00.000Z",
+            "time": "2026-11-15T10:10:00.000Z",
             "value": 100,
             "rawValue": 40.699
           },
           {
-            "time": "2026-11-16T03:00:00.000Z",
+            "time": "2026-11-16T10:10:00.000Z",
             "value": 100.24,
             "rawValue": 40.796
           },
           {
-            "time": "2026-11-17T03:00:00.000Z",
+            "time": "2026-11-17T10:10:00.000Z",
             "value": 100.45,
             "rawValue": 40.884
           },
           {
-            "time": "2026-11-18T03:00:00.000Z",
+            "time": "2026-11-18T10:10:00.000Z",
             "value": 100.63,
             "rawValue": 40.955
           },
           {
-            "time": "2026-11-19T03:00:00.000Z",
+            "time": "2026-11-19T10:10:00.000Z",
             "value": 100.75,
             "rawValue": 41.004
           },
           {
-            "time": "2026-11-20T03:00:00.000Z",
+            "time": "2026-11-20T10:10:00.000Z",
             "value": 100.8,
             "rawValue": 41.026
           },
           {
-            "time": "2026-11-21T03:00:00.000Z",
+            "time": "2026-11-21T10:10:00.000Z",
             "value": 100.79,
             "rawValue": 41.02
           },
           {
-            "time": "2026-11-22T03:00:00.000Z",
+            "time": "2026-11-22T10:10:00.000Z",
             "value": 100.72,
             "rawValue": 40.991
           },
           {
-            "time": "2026-11-23T03:00:00.000Z",
+            "time": "2026-11-23T10:10:00.000Z",
             "value": 100.59,
             "rawValue": 40.941
           },
           {
-            "time": "2026-11-24T03:00:00.000Z",
+            "time": "2026-11-24T10:10:00.000Z",
             "value": 100.44,
             "rawValue": 40.879
           },
           {
-            "time": "2026-11-25T03:00:00.000Z",
+            "time": "2026-11-25T10:10:00.000Z",
             "value": 100.28,
             "rawValue": 40.813
           },
           {
-            "time": "2026-11-26T03:00:00.000Z",
+            "time": "2026-11-26T10:10:00.000Z",
             "value": 100.13,
             "rawValue": 40.753
           },
           {
-            "time": "2026-11-27T03:00:00.000Z",
+            "time": "2026-11-27T10:10:00.000Z",
             "value": 100.02,
             "rawValue": 40.706
           },
           {
-            "time": "2026-11-28T03:00:00.000Z",
+            "time": "2026-11-28T10:10:00.000Z",
             "value": 99.95,
             "rawValue": 40.679
           },
           {
-            "time": "2026-11-29T03:00:00.000Z",
+            "time": "2026-11-29T10:10:00.000Z",
             "value": 99.95,
             "rawValue": 40.678
           },
           {
-            "time": "2026-11-30T03:00:00.000Z",
+            "time": "2026-11-30T10:10:00.000Z",
             "value": 100.01,
             "rawValue": 40.704
           },
           {
-            "time": "2026-12-01T03:00:00.000Z",
+            "time": "2026-12-01T10:10:00.000Z",
             "value": 100.14,
             "rawValue": 40.756
           },
           {
-            "time": "2026-12-02T03:00:00.000Z",
+            "time": "2026-12-02T10:10:00.000Z",
             "value": 100.32,
             "rawValue": 40.831
           },
           {
-            "time": "2026-12-03T03:00:00.000Z",
+            "time": "2026-12-03T10:10:00.000Z",
             "value": 100.54,
             "rawValue": 40.92
           },
           {
-            "time": "2026-12-04T03:00:00.000Z",
+            "time": "2026-12-04T10:10:00.000Z",
             "value": 100.78,
             "rawValue": 41.018
           },
           {
-            "time": "2026-12-05T03:00:00.000Z",
+            "time": "2026-12-05T10:10:00.000Z",
             "value": 101.02,
             "rawValue": 41.114
           },
           {
-            "time": "2026-12-06T03:00:00.000Z",
+            "time": "2026-12-06T10:10:00.000Z",
             "value": 101.23,
             "rawValue": 41.2
           },
           {
-            "time": "2026-12-07T03:00:00.000Z",
+            "time": "2026-12-07T10:10:00.000Z",
             "value": 101.4,
             "rawValue": 41.268
           },
           {
-            "time": "2026-12-08T03:00:00.000Z",
+            "time": "2026-12-08T10:10:00.000Z",
             "value": 101.51,
             "rawValue": 41.313
           },
           {
-            "time": "2026-12-09T03:00:00.000Z",
+            "time": "2026-12-09T10:10:00.000Z",
             "value": 101.55,
             "rawValue": 41.331
           },
           {
-            "time": "2026-12-10T03:00:00.000Z",
+            "time": "2026-12-10T10:10:00.000Z",
             "value": 101.53,
             "rawValue": 41.322
           },
           {
-            "time": "2026-12-11T03:00:00.000Z",
+            "time": "2026-12-11T10:10:00.000Z",
             "value": 101.45,
             "rawValue": 41.288
           },
           {
-            "time": "2026-12-12T03:00:00.000Z",
+            "time": "2026-12-12T10:10:00.000Z",
             "value": 101.32,
             "rawValue": 41.237
           },
           {
-            "time": "2026-12-13T03:00:00.000Z",
+            "time": "2026-12-13T10:10:00.000Z",
             "value": 101.16,
             "rawValue": 41.173
           },
           {
-            "time": "2026-12-14T03:00:00.000Z",
+            "time": "2026-12-14T10:10:00.000Z",
             "value": 101,
             "rawValue": 41.108
           }
@@ -1408,7 +1408,7 @@ export const memoryMarketData = {
         "score": 34,
         "severity": "low",
         "tone": "up",
-        "metric": "價 0.38% / 股 -3.07%",
+        "metric": "價 0.38% / 股 1.97%",
         "meaning": "沒有頂部確認警訊。",
         "sourceLabel": "TrendForce + Yahoo Finance",
         "sourceUrl": "https://www.trendforce.com.tw/price/dram/mobileDram_contract",
@@ -1421,7 +1421,7 @@ export const memoryMarketData = {
         "label": "TrendForce HBM Market Bulletin",
         "url": "https://www.trendforce.com/research/download/RP260513PF3",
         "status": "pass",
-        "checkedAt": "2026-12-14T05:49:47.178Z",
+        "checkedAt": "2026-12-14T23:38:58.855Z",
         "sourceAsOf": "2026-05-12T16:00:00.000Z",
         "note": "Monthly HBM bulletin; public page shows highlights, full PDF requires purchase or membership"
       },
@@ -1430,8 +1430,8 @@ export const memoryMarketData = {
         "label": "TrendForce DRAM Spot Price",
         "url": "https://www.trendforce.com.tw/price/dram/mobileDram_contract",
         "status": "pass",
-        "checkedAt": "2026-12-14T05:49:47.178Z",
-        "sourceAsOf": "2026-12-14T03:00:00.000Z",
+        "checkedAt": "2026-12-14T23:38:58.855Z",
+        "sourceAsOf": "2026-12-14T10:10:00.000Z",
         "note": "TrendForce public price table"
       },
       {
@@ -1439,7 +1439,7 @@ export const memoryMarketData = {
         "label": "TrendForce DRAM Contract Price",
         "url": "https://www.trendforce.com.tw/price/dram/mobileDram_contract",
         "status": "pass",
-        "checkedAt": "2026-12-14T05:49:47.178Z",
+        "checkedAt": "2026-12-14T23:38:58.855Z",
         "sourceAsOf": "2026-10-30T07:00:00.000Z",
         "note": "TrendForce public price table"
       },
@@ -1448,7 +1448,7 @@ export const memoryMarketData = {
         "label": "TrendForce NAND Flash Contract Price",
         "url": "https://www.trendforce.com.tw/price/flash/pcc_oem_ssd_contract",
         "status": "pass",
-        "checkedAt": "2026-12-14T05:49:47.178Z",
+        "checkedAt": "2026-12-14T23:38:58.855Z",
         "sourceAsOf": "2026-10-30T02:00:00.000Z",
         "note": "TrendForce public price table"
       },
@@ -1457,7 +1457,7 @@ export const memoryMarketData = {
         "label": "TrendForce Memory Wall Insight",
         "url": "https://www.trendforce.com.tw/insights/memory-wall",
         "status": "pass",
-        "checkedAt": "2026-12-14T05:49:47.178Z",
+        "checkedAt": "2026-12-14T23:38:58.855Z",
         "sourceAsOf": "2026-01-15T16:00:00.000Z",
         "note": "HBM / DDR5 / AI inference chain thesis"
       },
@@ -1466,7 +1466,7 @@ export const memoryMarketData = {
         "label": "TrendForce 2Q26 Memory Price Forecast",
         "url": "https://www.trendforce.com/presscenter/news/20260331-12995.html",
         "status": "pass",
-        "checkedAt": "2026-12-14T05:49:47.178Z",
+        "checkedAt": "2026-12-14T23:38:58.855Z",
         "sourceAsOf": "2026-03-30T16:00:00.000Z",
         "note": "DRAM 58-63% QoQ; NAND 70-75% QoQ forecast context"
       }
