@@ -1,6 +1,6 @@
 export const secSmartMoneyData = {
   "meta": {
-    "generatedAt": "2026-12-19T11:01:20.513Z",
+    "generatedAt": "2026-12-19T16:03:45.040Z",
     "sourceMode": "live-sec",
     "seedPath": null,
     "source": "SEC EDGAR Smart Money import",
@@ -26,18 +26,18 @@ export const secSmartMoneyData = {
       "freshness": {
         "status": "pass",
         "label": "正常",
-        "note": "下一個 13F 截止 2027-02-15（58 天）",
+        "note": "下一個 13F 截止 2027-02-15（57 天）",
         "next13fDeadline": "2027-02-15",
-        "next13fDeadlineDays": 58,
+        "next13fDeadlineDays": 57,
         "next13fReportDate": "2026-12-31",
         "next13fQuarter": "4Q"
       },
-      "checkedAt": "2026-12-19T11:01:20.513Z",
+      "checkedAt": "2026-12-19T16:03:45.040Z",
       "note": "13F 為季度延遲資料；Form 4 較接近即時，但需解讀交易代碼與 10b5-1。"
     }
   },
   "smartMoney": {
-    "generatedAt": "2026-12-19T11:01:20.513Z",
+    "generatedAt": "2026-12-19T16:03:45.039Z",
     "summary": {
       "status": "fail",
       "trackedFunds": 20,
@@ -60,13 +60,13 @@ export const secSmartMoneyData = {
       "freshness": {
         "status": "pass",
         "label": "正常",
-        "note": "下一個 13F 截止 2027-02-15（58 天）",
+        "note": "下一個 13F 截止 2027-02-15（57 天）",
         "next13fDeadline": "2027-02-15",
-        "next13fDeadlineDays": 58,
+        "next13fDeadlineDays": 57,
         "next13fReportDate": "2026-12-31",
         "next13fQuarter": "4Q"
       },
-      "checkedAt": "2026-12-19T11:01:20.513Z",
+      "checkedAt": "2026-12-19T16:03:45.040Z",
       "note": "13F 為季度延遲資料；Form 4 較接近即時，但需解讀交易代碼與 10b5-1。"
     },
     "funds": [
