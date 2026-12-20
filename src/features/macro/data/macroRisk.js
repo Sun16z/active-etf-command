@@ -1,53 +1,27 @@
 export const macroRiskData = {
   "meta": {
-    "generatedAt": "2026-12-20T14:45:03.773Z",
+    "generatedAt": "2026-12-20T19:01:50.951Z",
     "source": "us-market-radar macroRisk pipeline",
     "summary": {
-      "score": 100,
-      "label": "高壓力",
-      "tone": "strong-down",
-      "meaning": "宏觀壓力或大資金防守很強",
-      "highest": "美國國債水位",
+      "score": null,
+      "label": "資料不足",
+      "tone": "neutral",
+      "meaning": "資料不足",
+      "highest": "NA",
       "interpretation": "分數越高代表宏觀壓力、信用壓力或大資金防守越強；此區偏向提前示警，需搭配價格趨勢確認。"
     }
   },
   "macroRisk": {
-    "generatedAt": "2026-12-20T14:45:03.773Z",
+    "generatedAt": "2026-12-20T19:01:50.951Z",
     "summary": {
-      "score": 100,
-      "label": "高壓力",
-      "tone": "strong-down",
-      "meaning": "宏觀壓力或大資金防守很強",
-      "highest": "美國國債水位",
+      "score": null,
+      "label": "資料不足",
+      "tone": "neutral",
+      "meaning": "資料不足",
+      "highest": "NA",
       "interpretation": "分數越高代表宏觀壓力、信用壓力或大資金防守越強；此區偏向提前示警，需搭配價格趨勢確認。"
     },
     "indicators": [
-      {
-        "id": "us-debt",
-        "name": "美國國債水位",
-        "category": "主權債務",
-        "value": "$40.86T，約 30 交易日變化 +$308.3B",
-        "score": 100,
-        "label": "高壓力",
-        "tone": "strong-down",
-        "meaning": "宏觀壓力或大資金防守很強",
-        "asOf": "2026-12-17",
-        "checkedAt": "2026-12-20T14:45:03.773Z",
-        "cadence": "每日或交易日更新",
-        "sourceLabel": "U.S. Treasury FiscalData Debt to the Penny",
-        "sourceUrl": "https://fiscaldata.treasury.gov/datasets/debt-to-the-penny/debt-to-the-penny",
-        "explain": "總債務水位與近期增加速度偏高時，利率、財政與市場估值壓力會升高。",
-        "components": [
-          {
-            "label": "公眾持有債務",
-            "value": "$33.08T"
-          },
-          {
-            "label": "政府內部持有",
-            "value": "$7.78T"
-          }
-        ]
-      },
       {
         "id": "berkshire-cash",
         "name": "巴菲特現金水位",
@@ -58,11 +32,27 @@ export const macroRiskData = {
         "tone": "neutral",
         "meaning": "資料不足",
         "asOf": null,
-        "checkedAt": "2026-12-20T14:45:03.773Z",
+        "checkedAt": "2026-12-20T19:01:50.951Z",
         "cadence": "依來源更新",
         "sourceLabel": "資料不足，無法確認",
         "sourceUrl": null,
         "explain": "Berkshire SEC submissions HTTP 403"
+      },
+      {
+        "id": "us-debt",
+        "name": "美國國債水位",
+        "category": "主權債務",
+        "value": "資料抓取失敗",
+        "score": null,
+        "label": "資料不足",
+        "tone": "neutral",
+        "meaning": "資料不足",
+        "asOf": null,
+        "checkedAt": "2026-12-20T19:01:50.951Z",
+        "cadence": "依來源更新",
+        "sourceLabel": "資料不足，無法確認",
+        "sourceUrl": null,
+        "explain": "This operation was aborted"
       },
       {
         "id": "credit-stress",
@@ -74,15 +64,15 @@ export const macroRiskData = {
         "tone": "neutral",
         "meaning": "資料不足",
         "asOf": null,
-        "checkedAt": "2026-12-20T14:45:03.773Z",
+        "checkedAt": "2026-12-20T19:01:50.951Z",
         "cadence": "依來源更新",
         "sourceLabel": "資料不足，無法確認",
         "sourceUrl": null,
-        "explain": "FRED NFCI HTTP 403"
+        "explain": "FRED STLFSI4 HTTP 403"
       }
     ],
     "sourceHealth": {
-      "parsed": 1,
+      "parsed": 0,
       "total": 3
     }
   }
