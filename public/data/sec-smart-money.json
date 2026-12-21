@@ -1,6 +1,6 @@
 {
   "meta": {
-    "generatedAt": "2026-12-21T08:04:32.008Z",
+    "generatedAt": "2026-12-21T18:04:45.950Z",
     "sourceMode": "live-sec",
     "seedPath": null,
     "source": "SEC EDGAR Smart Money import",
@@ -26,18 +26,18 @@
       "freshness": {
         "status": "pass",
         "label": "正常",
-        "note": "下一個 13F 截止 2027-02-15（56 天）",
+        "note": "下一個 13F 截止 2027-02-15（55 天）",
         "next13fDeadline": "2027-02-15",
-        "next13fDeadlineDays": 56,
+        "next13fDeadlineDays": 55,
         "next13fReportDate": "2026-12-31",
         "next13fQuarter": "4Q"
       },
-      "checkedAt": "2026-12-21T08:04:32.008Z",
+      "checkedAt": "2026-12-21T18:04:45.950Z",
       "note": "13F 為季度延遲資料；Form 4 較接近即時，但需解讀交易代碼與 10b5-1。"
     }
   },
   "smartMoney": {
-    "generatedAt": "2026-12-21T08:04:32.007Z",
+    "generatedAt": "2026-12-21T18:04:45.949Z",
     "summary": {
       "status": "fail",
       "trackedFunds": 20,
@@ -60,13 +60,13 @@
       "freshness": {
         "status": "pass",
         "label": "正常",
-        "note": "下一個 13F 截止 2027-02-15（56 天）",
+        "note": "下一個 13F 截止 2027-02-15（55 天）",
         "next13fDeadline": "2027-02-15",
-        "next13fDeadlineDays": 56,
+        "next13fDeadlineDays": 55,
         "next13fReportDate": "2026-12-31",
         "next13fQuarter": "4Q"
       },
-      "checkedAt": "2026-12-21T08:04:32.008Z",
+      "checkedAt": "2026-12-21T18:04:45.950Z",
       "note": "13F 為季度延遲資料；Form 4 較接近即時，但需解讀交易代碼與 10b5-1。"
     },
     "funds": [
