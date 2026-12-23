@@ -1,23 +1,23 @@
 {
   "meta": {
-    "generatedAt": "2026-12-23T15:57:42.813Z",
+    "generatedAt": "2026-12-23T21:29:05.648Z",
     "source": "us-market-radar macroRisk pipeline",
     "summary": {
-      "score": 56.1,
-      "label": "觀察",
-      "tone": "neutral",
-      "meaning": "中性觀察",
+      "score": 65,
+      "label": "警戒",
+      "tone": "down",
+      "meaning": "壓力升溫，需要降低追高衝動",
       "highest": "美國國債水位",
       "interpretation": "分數越高代表宏觀壓力、信用壓力或大資金防守越強；此區偏向提前示警，需搭配價格趨勢確認。"
     }
   },
   "macroRisk": {
-    "generatedAt": "2026-12-23T15:57:42.813Z",
+    "generatedAt": "2026-12-23T21:29:05.648Z",
     "summary": {
-      "score": 56.1,
-      "label": "觀察",
-      "tone": "neutral",
-      "meaning": "中性觀察",
+      "score": 65,
+      "label": "警戒",
+      "tone": "down",
+      "meaning": "壓力升溫，需要降低追高衝動",
       "highest": "美國國債水位",
       "interpretation": "分數越高代表宏觀壓力、信用壓力或大資金防守越強；此區偏向提前示警，需搭配價格趨勢確認。"
     },
@@ -26,13 +26,13 @@
         "id": "us-debt",
         "name": "美國國債水位",
         "category": "主權債務",
-        "value": "$40.87T，約 30 交易日變化 +$342.3B",
+        "value": "$40.87T，約 30 交易日變化 +$363.0B",
         "score": 100,
         "label": "高壓力",
         "tone": "strong-down",
         "meaning": "宏觀壓力或大資金防守很強",
-        "asOf": "2026-12-21",
-        "checkedAt": "2026-12-23T15:57:42.730Z",
+        "asOf": "2026-12-22",
+        "checkedAt": "2026-12-23T21:29:05.648Z",
         "cadence": "每日或交易日更新",
         "sourceLabel": "U.S. Treasury FiscalData Debt to the Penny",
         "sourceUrl": "https://fiscaldata.treasury.gov/datasets/debt-to-the-penny/debt-to-the-penny",
@@ -40,11 +40,11 @@
         "components": [
           {
             "label": "公眾持有債務",
-            "value": "$33.08T"
+            "value": "$33.06T"
           },
           {
             "label": "政府內部持有",
-            "value": "$7.79T"
+            "value": "$7.81T"
           }
         ]
       },
@@ -52,13 +52,13 @@
         "id": "stlfsi",
         "name": "聖路易 Fed 金融壓力",
         "category": "金融壓力",
-        "value": "-0.22 / 5期 +0.27",
-        "score": 60.9,
-        "label": "警戒",
-        "tone": "down",
-        "meaning": "壓力升溫，需要降低追高衝動",
-        "asOf": "2026-12-11",
-        "checkedAt": "2026-12-23T15:57:42.813Z",
+        "value": "-0.24 / 5期 +0.63",
+        "score": 100,
+        "label": "高壓力",
+        "tone": "strong-down",
+        "meaning": "宏觀壓力或大資金防守很強",
+        "asOf": "2026-12-18",
+        "checkedAt": "2026-12-23T21:29:05.407Z",
         "cadence": "每週",
         "sourceLabel": "FRED St. Louis Fed FSI (STLFSI4)",
         "sourceUrl": "https://fred.stlouisfed.org/series/STLFSI4",
@@ -68,13 +68,13 @@
         "id": "hy-oas",
         "name": "美國高收益信用利差",
         "category": "信貸風險",
-        "value": "3.57% / 5期 -0.28 / 20期 -0.06",
-        "score": 27.1,
+        "value": "3.58% / 5期 -0.33 / 20期 -0.14",
+        "score": 27.3,
         "label": "低壓力",
         "tone": "up",
         "meaning": "壓力尚低",
-        "asOf": "2026-12-21",
-        "checkedAt": "2026-12-23T15:57:42.813Z",
+        "asOf": "2026-12-22",
+        "checkedAt": "2026-12-23T21:29:05.407Z",
         "cadence": "每日，收盤資料",
         "sourceLabel": "FRED ICE BofA US High Yield OAS (BAMLH0A0HYM2)",
         "sourceUrl": "https://fred.stlouisfed.org/series/BAMLH0A0HYM2",
@@ -90,7 +90,7 @@
         "tone": "up",
         "meaning": "壓力尚低",
         "asOf": "2026-12-18",
-        "checkedAt": "2026-12-23T15:57:42.813Z",
+        "checkedAt": "2026-12-23T21:29:05.407Z",
         "cadence": "每週",
         "sourceLabel": "FRED Chicago Fed NFCI (NFCI)",
         "sourceUrl": "https://fred.stlouisfed.org/series/NFCI",
@@ -106,7 +106,7 @@
         "tone": "neutral",
         "meaning": "資料不足",
         "asOf": null,
-        "checkedAt": "2026-12-23T15:57:42.813Z",
+        "checkedAt": "2026-12-23T21:29:05.648Z",
         "cadence": "依來源更新",
         "sourceLabel": "資料不足，無法確認",
         "sourceUrl": null,
